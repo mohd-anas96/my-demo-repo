@@ -1,4 +1,5 @@
- version: 0.2
+---
+version: 0.2
 
 phases:
   pre_build:
@@ -6,13 +7,13 @@ phases:
       - echo "Nothing to do in pre_build phase..."
   build:
     commands:
-      - echo "Build started on `date`"
+      - echo "Build started on $(date)"
       - echo "Zipping up the index.html file..."
   post_build:
     commands:
-      - echo "Build completed on `date`"
+      - echo "Build completed on $(date)"
 
-# This tells CodeBuild to grab 'index.html' and package it.
 artifacts:
   files:
     - index.html
+
